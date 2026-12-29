@@ -1,4 +1,5 @@
 
+
 name: Run
 
 on:
@@ -19,4 +20,4 @@ jobs:
           python-version: "3.11"
 
       - name: Run Python script
-        run: python extensions.py
+        run: python Week1/extensions.py

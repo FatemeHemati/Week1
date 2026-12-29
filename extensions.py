@@ -1,8 +1,8 @@
-filename=input ('File: ').lower().strip()
 
-dot=filename.rfind('.')
+filename = "image.jpg"
 
-filetype=filename[dot:]
+dot = filename.rfind('.')
+filetype = filename[dot:].lower()
 
 if filetype == '.jpg' or filetype == '.jpeg':
     print('image/jpeg')
@@ -16,5 +16,5 @@ elif filetype == '.txt':
     print('text/plain')
 elif filetype == '.zip':
     print('application/zip')
-else :
+else:
     print('application/octet-stream')
